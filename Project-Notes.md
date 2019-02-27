@@ -15,7 +15,7 @@ weight = 1101
 ```
 This tells Hugo that the markdown file's title is "4ths Prepared by 8vas" and that it should be given a page weight of "1101". Page weights set the order in which the page will appear. Because this is a tutorial website, page order is very important.
 
-Here's an example of a page that highlights the HTML text and the Image:
+Here's an [example of a page](http://faculty-web.at.northwestern.edu/music/gjerdingen/partimenti/collections/Durante/regole/01DurReg/01DurReg.htm) that highlights the HTML text and the Image:
 
 ![image](https://user-images.githubusercontent.com/24395592/53522370-d8061880-3a9f-11e9-87bd-25e474351ea0.png)
 
@@ -25,5 +25,58 @@ For every page, we need the **HTML text** and the **image** represented in markd
 title = "4ths Prepared by 8vas"
 weight = 1101
 +++
-Prima formazione della 4a la quale nasce dall' 8a. First preparation of the 4th, which stems from the 8va.
+Prima formazione della 4a la quale nasce dall' 8a. 
+First preparation of the 4th, which stems from the 8va.
+![4ths Prepared by 8vas](/durante/regole/01DurReg.jpg)
 ```
+We need this for every page that contains musical notation.
+
+## Guidelines
+### Content Organization
+We want the `content` folder to mimic the [collections page](http://faculty-web.at.northwestern.edu/music/gjerdingen/partimenti/collections/index.htm) of the source website as much as possible. Here's the folder nesting for the Durante section:
+```
+content/
+  durante/
+    regole/
+      _index.md
+      4ths-8vas.md
+      ...
+    numerati/
+      _index.md
+      ...
+    diminuiti/
+      _index.md
+      ...
+```
+### _index.md pages
+Hugo pays special attention to directory structures. The homepage of any section or subsection of the site does not need any special file name. It should be named `_index.md`. Hugo will then look at that file's directory and the file will inherit the directory's title. For example, the `_index.md` file that lives in the `/durante/` folder will be given the `/durante/` URL on the finished website. 
+
+### Weights
+Here's how weights should be assigned individual markdown files in the `weight = xxxx` field:
+
+| Content Folder | Weight |
+| -------------- | ------ |
+| about | 1xxx |
+| durante | 2xxx |
+| fenaroli | 3xxx |
+| greco | 4xxx|
+| leo | 5xxx |
+| paisiello | 6xxx |
+| scarlatti | 7xxx |
+| cotumacci | 8xxx |
+| fago | 9xxx |
+| furno | 10xxx |
+| insanguine | 11xxx |
+| mattei | 12xxx | 
+| sala | 13xxx | 
+| tritto | 14xxx |
+
+Each subsection should be given a number for the next digit. For example, here are the subsection weights for `durante`:
+
+| Subsection | Weight |
+| ---------- | ------ |
+| regole | 21xx |
+| numerati | 22xx |
+| diminuiti | 23xx |
+
+And so on and so forth.
