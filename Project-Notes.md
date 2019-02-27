@@ -2,7 +2,7 @@ We are migrating a website for a faculty member in the music school. The website
 
 ## Creating Markdown Files
 
-Hugo websites build HTML pages from Markdown files. Markdown files have the `.md` file extension. All of the files are contained in the [`content`](https://github.com/nulib/monuments/tree/master/content) folder. Markdown is a plain-text formatting syntax for the body text of web pages. Here's an [interactive tutorial](https://dillinger.io/) to test out its functionality. For this project, we will need to create markdown pages for each page that contains musical notation. 
+Hugo websites build HTML pages from Markdown files. Markdown files have the `.md` file extension. All of the files are contained in the [`content`](https://github.com/nulib/monuments/tree/master/content) folder. Markdown is a plain-text formatting syntax for the body text of web pages. For this project, we will need to create markdown pages for each page that contains musical notation. 
 
 In Hugo, the markdown files contain [TOML](https://learnxinyminutes.com/docs/toml/) front-matter. This is where the page's metadata will be contained, such as the title and page layout.
 
@@ -25,11 +25,18 @@ For every page, we need the **HTML text** and the **image** represented in markd
 title = "4ths Prepared by 8vas"
 weight = 1101
 +++
-Prima formazione della 4a la quale nasce dall' 8a. 
+
+## Prima formazione della 4a la quale nasce dall' 8a. 
+
 First preparation of the 4th, which stems from the 8va.
+
 ![4ths Prepared by 8vas](/durante/regole/01DurReg.jpg)
 ```
 We need this for every page that contains musical notation.
+
+Here's an example of the how the markdown page will be rendered with HTML and CSS:
+
+![image](https://user-images.githubusercontent.com/24395592/53530616-0858b180-3ab6-11e9-9e6c-577cdfa93c85.png)
 
 ## Guidelines
 ### Content Organization
