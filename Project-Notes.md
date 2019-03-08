@@ -88,7 +88,7 @@ Each subsection should be given a number for the next digit. For example, here a
 
 And so on and so forth.
 
-**IMAGES**
+# **IMAGES**
 for all of the 
 (/img/durante/01DurReg.jpg) << --
 you have to copy and paste this, and the way to do this is when you click on the image, right click and open in new URL. then you copy and paste the url but only the latter sections.
