@@ -1,5 +1,8 @@
 We are migrating a website for a faculty member in the music school. The website is a teaching tool, containing text, images, and audio. The website will be migrated to [Hugo](https://gohugo.io/). The images and the audio will be uploaded to [Arch](http://arch.library.northwestern.edu/). 
 
+Website to get/pull down/copy and paste the data:
+http://faculty-web.at.northwestern.edu/music/gjerdingen/partimenti/
+
 ## Creating Markdown Files
 
 Hugo websites build HTML pages from Markdown files. Markdown files have the `.md` file extension. All of the files are contained in the [`content`](https://github.com/nulib/monuments/tree/master/content) folder. Markdown is a plain-text formatting syntax for the body text of web pages. For this project, we will need to create markdown pages for each page that contains musical notation. 
